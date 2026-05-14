@@ -1,0 +1,20 @@
+export const actionVerbs = [
+  "accelerated",
+  "achieved",
+  "architected",
+  "built",
+  "collaborated",
+  "created",
+  "delivered",
+  "designed",
+  "developed",
+  "drove",
+  "improved",
+  "increased",
+  "launched",
+  "led",
+  "optimized",
+  "reduced",
+  "shipped",
+  "streamlined"
+];

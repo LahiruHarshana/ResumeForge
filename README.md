@@ -1,25 +1,61 @@
-# 🚀 ResumeForge
+# 🚀 ResumeForge - Next-Gen ATS-Friendly CV Generator
 
-ResumeForge is a next-generation, AI-powered, ATS-friendly CV Generator platform built with Next.js 15. It allows users to go from a blank page to a job-ready CV in minutes, providing a real-time editor, dynamic ATS-friendly templates, and (soon) powerful AI-driven content suggestions.
+<p align="center">
+  <img src="./public/screenshots/landing.png" alt="ResumeForge Landing Page" width="800"/>
+</p>
 
-## ✨ Features
+ResumeForge is a next-generation, AI-powered, ATS-friendly CV Generator platform built with Next.js 15. It allows users to go from a blank page to a job-ready CV in minutes, providing a real-time editor, dynamic ATS-friendly templates, and powerful AI-driven content suggestions.
 
-- **Live Editor & Preview:** Drag-and-drop resume builder with a side-by-side real-time preview.
-- **ATS Optimization:** Templates engineered to pass Applicant Tracking Systems without missing critical data.
-- **AI-Powered (In Progress):** Integrations to improve bullet points, fix grammar, and generate professional summaries using Groq/Gemini APIs.
-- **Demo Mode:** Bypass authentication and test the editor instantly using local browser storage.
-- **Multi-Template & Themes:** Switch seamlessly between various templates and color schemes.
-- **Auto-save:** Keeps your progress safe incrementally.
+## 📸 Screenshots
 
-## 🛠️ Tech Stack
+<p align="center">
+  <img src="./public/screenshots/dashboard.png" alt="Dashboard & ATS Score" width="400"/>
+  <img src="./public/screenshots/templates.png" alt="Template Selection" width="400"/>
+</p>
+<p align="center">
+  <img src="./public/screenshots/editor-experience.png" alt="Live Editor - Experience" width="400"/>
+  <img src="./public/screenshots/editor-skills.png" alt="Live Editor - Skills" width="400"/>
+</p>
+
+## 🌟 Vision & Why This Is Different
+
+Most resume builders are just form-fillers with templates. **ResumeForge** is an AI-first, ATS-optimized resume builder where users go from a blank page to a job-ready CV in under 10 minutes, with real-time ATS feedback and job-description-aware suggestions that competitors usually charge premium subscriptions for.
+
+### 🔥 Unique Differentiators
+- **Real-time ATS Score (0–100):** Free, live ATS scoring with a detailed breakdown.
+- **AI Content Generator:** Free job titles, bullet points, and summaries using Groq/Gemini APIs.
+- **Job Description Matcher:** Paste a JD and get a keyword match percentage heatmap.
+- **Multi-format Export:** Export to PDF, DOCX, JSON, plain text, and HTML.
+- **Public Shareable URL:** Generate a custom slug for your resume with analytics tracking.
+
+## ✨ Complete Feature List
+
+### 🟢 Core Features
+- User authentication (Email, Google, GitHub)
+- Drag-and-drop CV builder with side-by-side live preview
+- 15+ ATS-friendly templates with customizable themes
+- Comprehensive sections: Personal info, Summary, Experience, Education, Skills, Projects, etc.
+- High-quality, ATS-readable PDF export
+- Mobile responsive editor with auto-save
+
+### 🔵 Advanced AI Integrations
+- **AI Bullet Point Improver:** Rewrite weak bullets using the STAR/CAR method.
+- **Grammar & Spell Checker:** Powered by the LanguageTool API.
+- **Cover Letter Builder:** AI-powered, context-aware, and tailored to the job.
+- **Interview Prep:** AI generates likely interview questions directly from your CV.
+- **Skills Gap Analysis:** Compare your CV against job postings to identify missing skills.
+
+## 🛠️ Tech Stack — 100% Free Tools
 
 - **Framework:** [Next.js 15](https://nextjs.org/) (App Router, React 19)
 - **Language:** TypeScript
 - **Styling:** [Tailwind CSS 4](https://tailwindcss.com/) & [shadcn/ui](https://ui.shadcn.com/)
-- **State Management:** [Zustand](https://zustand-demo.pmnd.rs/) with persist middleware
+- **State Management:** [Zustand](https://zustand-demo.pmnd.rs/) with persist middleware & TanStack Query
 - **Database:** [Supabase](https://supabase.com/) (PostgreSQL)
 - **ORM:** [Drizzle ORM](https://orm.drizzle.team/)
 - **Authentication:** [NextAuth.js v5 (Auth.js)](https://authjs.dev/)
+- **AI APIs:** Groq (Llama 3.3) & Google Gemini API
+- **PDF Generation:** @react-pdf/renderer
 
 ---
 
